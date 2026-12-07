@@ -1,17 +1,5 @@
 [
   {
-    "summary": "Paper & Cardboard collection",
-    "date": "2026-12-07"
-  },
-  {
-    "summary": "Non-Recyclable Refuse collection",
-    "date": "2026-12-07"
-  },
-  {
-    "summary": "Food Waste collection",
-    "date": "2026-12-07"
-  },
-  {
     "summary": "Mixed Recycling (Cans, Plastics & Glass) collection",
     "date": "2026-12-14"
   },
@@ -118,5 +106,17 @@
   {
     "summary": "Food Waste collection",
     "date": "2027-02-22"
+  },
+  {
+    "summary": "Non-Recyclable Refuse collection",
+    "date": "2027-03-01"
+  },
+  {
+    "summary": "Paper & Cardboard collection",
+    "date": "2027-03-01"
+  },
+  {
+    "summary": "Food Waste collection",
+    "date": "2027-03-01"
   }
 ]
